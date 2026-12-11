@@ -222,17 +222,68 @@ background: #28553A;
 
 <style>
 .quarto-title-block .quarto-title-banner {
-  padding-bottom: 24px; # padding adjustment so logo is not cut-off
+  padding-bottom: 24px;
+}
+.newsletter-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+.newsletter-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12) !important;
+}
+.newsletter-card figure.figure,
+.newsletter-card p {
+  margin-bottom: 0;
+}
+.newsletter-card .card-body p {
+  margin-bottom: 0.75rem;
+}
+.newsletter-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1.414;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid #dee2e6;
+  display: block;
 }
 </style>
-<h1>
-SNAP Newsletter May 2026
-</h1>
-<p>SNAP newsletter for May 2026 can be found <a href="newsletters/Newsletter_May_2026.pdf">here</a>.</p>
-<h1>
-SNAP Newsletter August 2025
-</h1>
-<p>SNAP newsletter for August 2025 can be found <a href="newsletters/Newsletter_August2025.pdf">here</a>.</p>
+<p>Browse past and current issues of the SNAP Newsletter. Click any preview below to open the full PDF.</p>
+<div class="grid mt-3">
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm newsletter-card">
+<p><a href="newsletters/SNAP_Newsletter_Dec2026.pdf" target="_blank"><img src="newsletters/SNAP_Newsletter_Dec2026.png" class="newsletter-thumb img-fluid" alt="SNAP Newsletter December 2026 first page preview"></a></p>
+<section id="december-2026" class="level4 card-body d-flex flex-column">
+<h4 class="anchored" data-anchor-id="december-2026">December 2026</h4>
+<p>Christmas Drinks, SNAP Annual Symposium 2026, Coffee Meet-ups, and Previous Workshops.</p>
+<p><a href="newsletters/SNAP_Newsletter_Dec2026.pdf" class="btn btn-success btn-sm mt-auto" target="_blank">Open PDF</a></p>
+</section>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm newsletter-card">
+<p><a href="newsletters/Newsletter_May_2026.pdf" target="_blank"><img src="newsletters/Newsletter_May_2026.png" class="newsletter-thumb img-fluid" alt="SNAP Newsletter May 2026 first page preview"></a></p>
+<section id="may-2026" class="level4 card-body d-flex flex-column">
+<h4 class="anchored" data-anchor-id="may-2026">May 2026</h4>
+<p>Upcoming Workshops, Coffee Meet-ups, New Rāpoi Specialist, and Student Representative Recruitment.</p>
+<p><a href="newsletters/Newsletter_May_2026.pdf" class="btn btn-success btn-sm mt-auto" target="_blank">Open PDF</a></p>
+</section>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="card h-100 shadow-sm newsletter-card">
+<p><a href="newsletters/Newsletter_August2025.pdf" target="_blank"><img src="newsletters/Newsletter_August2025.png" class="newsletter-thumb img-fluid" alt="SNAP Newsletter August 2025 first page preview"></a></p>
+<section id="august-2025" class="level4 card-body d-flex flex-column">
+<h4 class="anchored" data-anchor-id="august-2025">August 2025</h4>
+<p>SNAP Website, Recent Events, REANNZ &amp; NeSI Merger Update, and SNAP Initiatives.</p>
+<p><a href="newsletters/Newsletter_August2025.pdf" class="btn btn-success btn-sm mt-auto" target="_blank">Open PDF</a></p>
+</section>
+</div>
+</div>
+</div>
 
 
 
